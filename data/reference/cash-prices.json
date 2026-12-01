@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-30T16:54:24.022Z",
+  "generatedAt": "2026-12-01T23:52:13.171Z",
   "cashPrices": {
     "iphone-17-256gb": 7219,
-    "samsung-galaxy-s26-ultra-256gb": 7120,
+    "samsung-galaxy-s26-ultra-256gb": 7499,
     "samsung-galaxy-s26-256gb": 4999,
-    "samsung-galaxy-s26-plus-256gb": 5999,
-    "google-pixel-11-256gb": 6029,
-    "google-pixel-11-pro-256gb": 7602,
-    "google-pixel-11-pro-xl-256gb": 9344
+    "samsung-galaxy-s26-plus-256gb": 7358,
+    "google-pixel-11-256gb": 5960,
+    "google-pixel-11-pro-256gb": 7565,
+    "google-pixel-11-pro-xl-256gb": 9320
   },
   "cashPriceSource": {
     "iphone-17-256gb": "pricerunner",
-    "samsung-galaxy-s26-ultra-256gb": "oister",
+    "samsung-galaxy-s26-ultra-256gb": "pricerunner",
     "samsung-galaxy-s26-256gb": "pricerunner",
     "samsung-galaxy-s26-plus-256gb": "pricerunner",
     "google-pixel-11-256gb": "pricerunner",
@@ -27,6 +27,8 @@
     "google-pixel-11-pro-256gb": 1,
     "google-pixel-11-pro-xl-256gb": 1
   },
-  "cheapestMonthly": 99,
-  "warnings": []
+  "cheapestMonthly": 1,
+  "warnings": [
+    "samsung-galaxy-s26-ultra-256gb: referencen 7499 kr. fra pricerunner ligger markant under næstlaveste 10800 kr. fra oister — sandsynligvis parallelimport"
+  ]
 }
