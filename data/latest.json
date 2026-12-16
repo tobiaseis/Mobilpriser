@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:29:49.731Z",
+  "generatedAt": "2026-12-16T01:07:53.008Z",
   "offers": [
     {
       "id": "yousee:samsung-galaxy-s26-256gb",
@@ -21,7 +21,7 @@
       },
       "computedMinPrice": 10113,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:33.145Z",
+      "scrapedAt": "2026-12-16T01:05:31.151Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -45,7 +45,7 @@
       },
       "computedMinPrice": 13613,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:35.055Z",
+      "scrapedAt": "2026-12-16T01:05:33.666Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -69,7 +69,7 @@
       },
       "computedMinPrice": 10293,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:36.978Z",
+      "scrapedAt": "2026-12-16T01:05:35.595Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -93,7 +93,7 @@
       },
       "computedMinPrice": 9113,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:38.701Z",
+      "scrapedAt": "2026-12-16T01:05:37.327Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -117,7 +117,7 @@
       },
       "computedMinPrice": 10713,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:40.487Z",
+      "scrapedAt": "2026-12-16T01:05:39.237Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -141,7 +141,7 @@
       },
       "computedMinPrice": 12213,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:42.122Z",
+      "scrapedAt": "2026-12-16T01:05:41.045Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -164,7 +164,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:44.008Z",
+      "scrapedAt": "2026-12-16T01:05:42.953Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -187,7 +187,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:45.297Z",
+      "scrapedAt": "2026-12-16T01:05:44.236Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -210,7 +210,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:47.042Z",
+      "scrapedAt": "2026-12-16T01:05:45.408Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -233,7 +233,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:49.931Z",
+      "scrapedAt": "2026-12-16T01:05:46.581Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -256,7 +256,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:26:52.251Z",
+      "scrapedAt": "2026-12-16T01:05:47.742Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -279,7 +279,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:27:02.663Z",
+      "scrapedAt": "2026-12-16T01:05:57.793Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -302,7 +302,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:27:31.067Z",
+      "scrapedAt": "2026-12-16T01:06:19.729Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -325,7 +325,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:27:50.582Z",
+      "scrapedAt": "2026-12-16T01:06:38.121Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -348,7 +348,30 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:28:00.304Z",
+      "scrapedAt": "2026-12-16T01:06:48.178Z",
+      "source": "text-pattern",
+      "confidence": "medium"
+    },
+    {
+      "id": "telmore:google-pixel-11-pro-256gb",
+      "provider": "telmore",
+      "phone": {
+        "brand": "Google",
+        "model": "Pixel 11 Pro",
+        "storage": 256,
+        "slug": "google-pixel-11-pro-256gb"
+      },
+      "url": "https://www.telmore.dk/shop/mobiltelefoner/google/pixel-11-pro-obsidian-256gb",
+      "minPrice": 10293,
+      "components": {
+        "upfront": 8499,
+        "deviceMonthly": 0,
+        "planMonthly": 299,
+        "setupFee": 0
+      },
+      "computedMinPrice": null,
+      "bindingMonths": 6,
+      "scrapedAt": "2026-12-16T01:06:58.136Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -371,7 +394,53 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:28:21.599Z",
+      "scrapedAt": "2026-12-16T01:07:08.018Z",
+      "source": "text-pattern",
+      "confidence": "medium"
+    },
+    {
+      "id": "tre:samsung-galaxy-s26-256gb",
+      "provider": "tre",
+      "phone": {
+        "brand": "Samsung",
+        "model": "Galaxy S26",
+        "storage": 256,
+        "slug": "samsung-galaxy-s26-256gb"
+      },
+      "url": "https://www.3.dk/shop/mobiler/samsung/samsung-galaxy-s26/",
+      "minPrice": 4739,
+      "components": {
+        "upfront": 2999,
+        "deviceMonthly": 0,
+        "planMonthly": 290,
+        "setupFee": 0
+      },
+      "computedMinPrice": null,
+      "bindingMonths": 6,
+      "scrapedAt": "2026-12-16T01:07:43.215Z",
+      "source": "text-pattern",
+      "confidence": "medium"
+    },
+    {
+      "id": "tre:iphone-17-256gb",
+      "provider": "tre",
+      "phone": {
+        "brand": "Apple",
+        "model": "iPhone 17",
+        "storage": 256,
+        "slug": "iphone-17-256gb"
+      },
+      "url": "https://www.3.dk/shop/mobiler/apple/iphone-17/",
+      "minPrice": 8739,
+      "components": {
+        "upfront": 6999,
+        "deviceMonthly": 0,
+        "planMonthly": 290,
+        "setupFee": 0
+      },
+      "computedMinPrice": null,
+      "bindingMonths": 6,
+      "scrapedAt": "2026-12-16T01:07:52.006Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -396,7 +465,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:28:35.657Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "callme:samsung-galaxy-s26-ultra-256gb",
@@ -419,7 +489,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:28:46.462Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "callme:google-pixel-11-256gb",
@@ -442,7 +513,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:28:55.933Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "callme:google-pixel-11-pro-256gb",
@@ -465,7 +537,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:07.113Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "callme:google-pixel-11-pro-xl-256gb",
@@ -488,7 +561,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:17.158Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "norlys:samsung-galaxy-s26-256gb",
@@ -511,7 +585,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:19.839Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "norlys:samsung-galaxy-s26-plus-256gb",
@@ -534,7 +609,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:21.864Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "norlys:samsung-galaxy-s26-ultra-256gb",
@@ -557,7 +633,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:23.737Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "norlys:iphone-17-256gb",
@@ -580,7 +657,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:25.693Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "norlys:google-pixel-11-256gb",
@@ -603,7 +681,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:28.688Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "norlys:google-pixel-11-pro-256gb",
@@ -626,7 +705,8 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:30.576Z",
       "source": "text-pattern",
-      "confidence": "low"
+      "confidence": "low",
+      "stale": true
     },
     {
       "id": "norlys:google-pixel-11-pro-xl-256gb",
@@ -649,76 +729,7 @@
       "bindingMonths": 6,
       "scrapedAt": "2026-12-14T22:29:32.268Z",
       "source": "text-pattern",
-      "confidence": "low"
-    },
-    {
-      "id": "tre:samsung-galaxy-s26-256gb",
-      "provider": "tre",
-      "phone": {
-        "brand": "Samsung",
-        "model": "Galaxy S26",
-        "storage": 256,
-        "slug": "samsung-galaxy-s26-256gb"
-      },
-      "url": "https://www.3.dk/shop/mobiler/samsung/samsung-galaxy-s26/",
-      "minPrice": 4739,
-      "components": {
-        "upfront": 2999,
-        "deviceMonthly": 0,
-        "planMonthly": 290,
-        "setupFee": 0
-      },
-      "computedMinPrice": null,
-      "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:29:40.311Z",
-      "source": "text-pattern",
-      "confidence": "medium"
-    },
-    {
-      "id": "tre:iphone-17-256gb",
-      "provider": "tre",
-      "phone": {
-        "brand": "Apple",
-        "model": "iPhone 17",
-        "storage": 256,
-        "slug": "iphone-17-256gb"
-      },
-      "url": "https://www.3.dk/shop/mobiler/apple/iphone-17/",
-      "minPrice": 8739,
-      "components": {
-        "upfront": 6999,
-        "deviceMonthly": 0,
-        "planMonthly": 290,
-        "setupFee": 0
-      },
-      "computedMinPrice": null,
-      "bindingMonths": 6,
-      "scrapedAt": "2026-12-14T22:29:48.729Z",
-      "source": "text-pattern",
-      "confidence": "medium"
-    },
-    {
-      "id": "telmore:google-pixel-11-pro-256gb",
-      "provider": "telmore",
-      "phone": {
-        "brand": "Google",
-        "model": "Pixel 11 Pro",
-        "storage": 256,
-        "slug": "google-pixel-11-pro-256gb"
-      },
-      "url": "https://www.telmore.dk/shop/mobiltelefoner/google/pixel-11-pro-obsidian-256gb",
-      "minPrice": 10293,
-      "components": {
-        "upfront": 8499,
-        "deviceMonthly": 0,
-        "planMonthly": 299,
-        "setupFee": 0
-      },
-      "computedMinPrice": null,
-      "bindingMonths": 6,
-      "scrapedAt": "2026-12-13T19:54:12.782Z",
-      "source": "text-pattern",
-      "confidence": "medium",
+      "confidence": "low",
       "stale": true
     },
     {
@@ -798,9 +809,32 @@
     "cbb/samsung-galaxy-s26-256gb: udbyderen afviser vores bot (HTTP 403) — ikke tilgængelig",
     "cbb/google-pixel-11-256gb: udbyderen afviser vores bot (HTTP 403) — ikke tilgængelig",
     "cbb/google-pixel-11-pro-256gb: udbyderen afviser vores bot (HTTP 403) — ikke tilgængelig",
-    "norlys/iphone-17-pro-256gb: kunne ikke hente siden (HTTP 404 for https://shop.norlys.dk/shop/apple/apple-iphone-17-pro/)",
-    "telmore: kasserede 7793 kr., som blev fundet identisk for samsung-galaxy-s26-plus-256gb, iphone-17-256gb, google-pixel-11-pro-256gb — et beløb, der er ens på tværs af modeller, hører til siden og ikke til telefonen",
-    "telmore:google-pixel-11-pro-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "callme/samsung-galaxy-s26-256gb: kunne ikke hente siden (fetch failed)",
+    "callme/samsung-galaxy-s26-ultra-256gb: kunne ikke hente siden (fetch failed)",
+    "callme/google-pixel-11-256gb: kunne ikke hente siden (fetch failed)",
+    "callme/google-pixel-11-pro-256gb: kunne ikke hente siden (fetch failed)",
+    "callme/google-pixel-11-pro-xl-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/samsung-galaxy-s26-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/samsung-galaxy-s26-plus-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/samsung-galaxy-s26-ultra-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/iphone-17-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/iphone-17-pro-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/google-pixel-11-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/google-pixel-11-pro-256gb: kunne ikke hente siden (fetch failed)",
+    "norlys/google-pixel-11-pro-xl-256gb: kunne ikke hente siden (fetch failed)",
+    "telmore: kasserede 7793 kr., som blev fundet identisk for samsung-galaxy-s26-plus-256gb, iphone-17-256gb — et beløb, der er ens på tværs af modeller, hører til siden og ikke til telefonen",
+    "callme:samsung-galaxy-s26-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "callme:samsung-galaxy-s26-ultra-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "callme:google-pixel-11-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "callme:google-pixel-11-pro-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "callme:google-pixel-11-pro-xl-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "norlys:samsung-galaxy-s26-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "norlys:samsung-galaxy-s26-plus-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "norlys:samsung-galaxy-s26-ultra-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "norlys:iphone-17-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "norlys:google-pixel-11-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "norlys:google-pixel-11-pro-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "norlys:google-pixel-11-pro-xl-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
     "telmore:samsung-galaxy-s26-plus-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
     "norlys:iphone-17-pro-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
     "telmore:iphone-17-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)"
