@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T11:42:12.546Z",
+  "generatedAt": "2026-12-18T11:18:01.537Z",
   "cashPrices": {
     "iphone-17-256gb": 7499,
     "samsung-galaxy-s26-ultra-256gb": 7499,
     "samsung-galaxy-s26-256gb": 4999,
-    "samsung-galaxy-s26-plus-256gb": 7641,
-    "google-pixel-11-256gb": 5799,
+    "samsung-galaxy-s26-plus-256gb": 7638,
+    "google-pixel-11-256gb": 5788,
     "google-pixel-11-pro-256gb": 8357,
-    "google-pixel-11-pro-xl-256gb": 8667
+    "google-pixel-11-pro-xl-256gb": 8655
   },
   "cashPriceSource": {
     "iphone-17-256gb": "pricerunner",
