@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:17:54.753Z",
+  "generatedAt": "2026-12-24T12:37:01.545Z",
   "offers": [
     {
       "id": "yousee:samsung-galaxy-s26-256gb",
@@ -21,7 +21,7 @@
       },
       "computedMinPrice": 10113,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:32.834Z",
+      "scrapedAt": "2026-12-24T12:33:52.011Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -45,7 +45,7 @@
       },
       "computedMinPrice": 13613,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:34.869Z",
+      "scrapedAt": "2026-12-24T12:33:53.931Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -69,7 +69,7 @@
       },
       "computedMinPrice": 10293,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:36.784Z",
+      "scrapedAt": "2026-12-24T12:33:55.764Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -93,7 +93,7 @@
       },
       "computedMinPrice": 9113,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:38.531Z",
+      "scrapedAt": "2026-12-24T12:33:57.495Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -117,7 +117,7 @@
       },
       "computedMinPrice": 10713,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:40.420Z",
+      "scrapedAt": "2026-12-24T12:33:59.166Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -141,7 +141,7 @@
       },
       "computedMinPrice": 12213,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:42.114Z",
+      "scrapedAt": "2026-12-24T12:34:00.786Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -164,7 +164,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:44.145Z",
+      "scrapedAt": "2026-12-24T12:34:02.952Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -187,7 +187,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:47.281Z",
+      "scrapedAt": "2026-12-24T12:34:04.261Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -210,7 +210,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:48.486Z",
+      "scrapedAt": "2026-12-24T12:34:06.025Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -233,7 +233,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:50.383Z",
+      "scrapedAt": "2026-12-24T12:34:07.208Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -256,7 +256,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:14:51.589Z",
+      "scrapedAt": "2026-12-24T12:34:08.401Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -279,7 +279,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:15:02.828Z",
+      "scrapedAt": "2026-12-24T12:34:20.480Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -302,7 +302,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:15:26.494Z",
+      "scrapedAt": "2026-12-24T12:34:42.819Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -325,7 +325,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:15:47.607Z",
+      "scrapedAt": "2026-12-24T12:35:03.039Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -348,7 +348,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:15:58.743Z",
+      "scrapedAt": "2026-12-24T12:35:13.405Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -371,7 +371,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:16:09.614Z",
+      "scrapedAt": "2026-12-24T12:35:23.945Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -394,7 +394,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:16:20.339Z",
+      "scrapedAt": "2026-12-24T12:35:36.768Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -417,7 +417,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:16:34.555Z",
+      "scrapedAt": "2026-12-24T12:35:50.000Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -440,7 +440,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:16:47.481Z",
+      "scrapedAt": "2026-12-24T12:35:59.943Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -463,7 +463,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:16:58.327Z",
+      "scrapedAt": "2026-12-24T12:36:09.787Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -486,7 +486,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:10.379Z",
+      "scrapedAt": "2026-12-24T12:36:19.238Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -509,7 +509,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:21.382Z",
+      "scrapedAt": "2026-12-24T12:36:29.110Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -532,7 +532,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:24.622Z",
+      "scrapedAt": "2026-12-24T12:36:32.691Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -555,7 +555,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:27.480Z",
+      "scrapedAt": "2026-12-24T12:36:34.739Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -578,7 +578,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:29.376Z",
+      "scrapedAt": "2026-12-24T12:36:36.608Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -601,7 +601,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:31.372Z",
+      "scrapedAt": "2026-12-24T12:36:38.663Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -624,7 +624,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:34.583Z",
+      "scrapedAt": "2026-12-24T12:36:41.690Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -647,7 +647,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:36.547Z",
+      "scrapedAt": "2026-12-24T12:36:43.576Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -670,7 +670,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:38.324Z",
+      "scrapedAt": "2026-12-24T12:36:45.410Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -693,7 +693,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:45.832Z",
+      "scrapedAt": "2026-12-24T12:36:52.353Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -716,7 +716,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-23T12:17:53.751Z",
+      "scrapedAt": "2026-12-24T12:37:00.542Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
