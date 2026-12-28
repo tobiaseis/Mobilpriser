@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:49:00.295Z",
+  "generatedAt": "2026-12-28T14:13:19.430Z",
   "offers": [
     {
       "id": "yousee:samsung-galaxy-s26-256gb",
@@ -21,7 +21,7 @@
       },
       "computedMinPrice": 10113,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:25.278Z",
+      "scrapedAt": "2026-12-28T14:09:40.939Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -45,7 +45,7 @@
       },
       "computedMinPrice": 13613,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:27.171Z",
+      "scrapedAt": "2026-12-28T14:09:42.866Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -69,7 +69,7 @@
       },
       "computedMinPrice": 9813,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:29.114Z",
+      "scrapedAt": "2026-12-28T14:09:44.801Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -93,7 +93,7 @@
       },
       "computedMinPrice": 9113,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:30.949Z",
+      "scrapedAt": "2026-12-28T14:09:46.602Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -117,7 +117,7 @@
       },
       "computedMinPrice": 10713,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:32.623Z",
+      "scrapedAt": "2026-12-28T14:09:48.484Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -141,7 +141,7 @@
       },
       "computedMinPrice": 12213,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:34.292Z",
+      "scrapedAt": "2026-12-28T14:09:50.374Z",
       "source": "computed",
       "confidence": "low"
     },
@@ -155,16 +155,16 @@
         "slug": "samsung-galaxy-s26-ultra-256gb"
       },
       "url": "https://www.telenor.dk/shop/mobil/samsung/samsung-galaxy-s26-ultra-256gb-black/",
-      "minPrice": 7233,
+      "minPrice": 8733,
       "components": {
-        "upfront": 5499,
+        "upfront": 6999,
         "deviceMonthly": 0,
         "planMonthly": 289,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:36.493Z",
+      "scrapedAt": "2026-12-28T14:09:52.559Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -178,16 +178,16 @@
         "slug": "iphone-17-256gb"
       },
       "url": "https://www.telenor.dk/shop/mobil/apple/apple-iphone-17-256gb-purple/",
-      "minPrice": 8733,
+      "minPrice": 7733,
       "components": {
-        "upfront": 6999,
+        "upfront": 5999,
         "deviceMonthly": 0,
         "planMonthly": 289,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:37.891Z",
+      "scrapedAt": "2026-12-28T14:09:55.982Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -201,16 +201,16 @@
         "slug": "google-pixel-11-256gb"
       },
       "url": "https://www.telenor.dk/shop/mobil/google/google-pixel-11-256gb-black/",
-      "minPrice": 5233,
+      "minPrice": 8533,
       "components": {
-        "upfront": 3499,
+        "upfront": 6799,
         "deviceMonthly": 0,
         "planMonthly": 289,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:39.126Z",
+      "scrapedAt": "2026-12-28T14:09:57.201Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -224,16 +224,16 @@
         "slug": "google-pixel-11-pro-256gb"
       },
       "url": "https://www.telenor.dk/shop/mobil/google/google-pixel-11-pro-256gb-black/",
-      "minPrice": 10033,
+      "minPrice": 6533,
       "components": {
-        "upfront": 8299,
+        "upfront": 4799,
         "deviceMonthly": 0,
         "planMonthly": 289,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:41.399Z",
+      "scrapedAt": "2026-12-28T14:09:58.418Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -256,32 +256,9 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:43.813Z",
+      "scrapedAt": "2026-12-28T14:09:59.633Z",
       "source": "text-pattern",
       "confidence": "low"
-    },
-    {
-      "id": "telmore:samsung-galaxy-s26-256gb",
-      "provider": "telmore",
-      "phone": {
-        "brand": "Samsung",
-        "model": "Galaxy S26",
-        "storage": 256,
-        "slug": "samsung-galaxy-s26-256gb"
-      },
-      "url": "https://www.telmore.dk/shop/mobiltelefoner/Samsung/galaxy-s26-white-256gb",
-      "minPrice": 5793,
-      "components": {
-        "upfront": 3999,
-        "deviceMonthly": 0,
-        "planMonthly": 299,
-        "setupFee": 0
-      },
-      "computedMinPrice": null,
-      "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:45:59.632Z",
-      "source": "text-pattern",
-      "confidence": "medium"
     },
     {
       "id": "telmore:samsung-galaxy-s26-ultra-256gb",
@@ -293,62 +270,39 @@
         "slug": "samsung-galaxy-s26-ultra-256gb"
       },
       "url": "https://www.telmore.dk/shop/mobiltelefoner/samsung/galaxy-s26-ultra",
-      "minPrice": 12293,
+      "minPrice": 7793,
       "components": {
-        "upfront": 10499,
+        "upfront": 5999,
         "deviceMonthly": 0,
         "planMonthly": 299,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:46:28.906Z",
+      "scrapedAt": "2026-12-28T14:10:45.720Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
     {
-      "id": "telmore:iphone-17-pro-256gb",
+      "id": "telmore:iphone-17-256gb",
       "provider": "telmore",
       "phone": {
         "brand": "Apple",
-        "model": "iPhone 17 Pro",
+        "model": "iPhone 17",
         "storage": 256,
-        "slug": "iphone-17-pro-256gb"
+        "slug": "iphone-17-256gb"
       },
-      "url": "https://www.telmore.dk/shop/mobiltelefoner/apple/iphone-17-pro",
-      "minPrice": 10593,
+      "url": "https://www.telmore.dk/shop/mobiltelefoner/apple/iphone-17",
+      "minPrice": 8593,
       "components": {
-        "upfront": 8799,
+        "upfront": 6799,
         "deviceMonthly": 0,
         "planMonthly": 299,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:46:54.174Z",
-      "source": "text-pattern",
-      "confidence": "medium"
-    },
-    {
-      "id": "telmore:google-pixel-11-256gb",
-      "provider": "telmore",
-      "phone": {
-        "brand": "Google",
-        "model": "Pixel 11",
-        "storage": 256,
-        "slug": "google-pixel-11-256gb"
-      },
-      "url": "https://www.telmore.dk/shop/mobiltelefoner/google/pixel-11-obsidian-256gb",
-      "minPrice": 8793,
-      "components": {
-        "upfront": 6999,
-        "deviceMonthly": 0,
-        "planMonthly": 299,
-        "setupFee": 0
-      },
-      "computedMinPrice": null,
-      "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:47:07.523Z",
+      "scrapedAt": "2026-12-28T14:10:58.414Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -371,7 +325,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:47:20.807Z",
+      "scrapedAt": "2026-12-28T14:11:37.302Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -394,7 +348,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:47:33.910Z",
+      "scrapedAt": "2026-12-28T14:11:50.395Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -417,7 +371,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:47:48.189Z",
+      "scrapedAt": "2026-12-28T14:12:04.760Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -440,7 +394,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:47:58.501Z",
+      "scrapedAt": "2026-12-28T14:12:17.010Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -463,7 +417,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:09.658Z",
+      "scrapedAt": "2026-12-28T14:12:27.586Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -486,7 +440,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:20.170Z",
+      "scrapedAt": "2026-12-28T14:12:37.446Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -509,7 +463,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:30.464Z",
+      "scrapedAt": "2026-12-28T14:12:47.931Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -532,7 +486,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:33.089Z",
+      "scrapedAt": "2026-12-28T14:12:50.736Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -555,7 +509,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:35.135Z",
+      "scrapedAt": "2026-12-28T14:12:52.738Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -578,7 +532,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:37.071Z",
+      "scrapedAt": "2026-12-28T14:12:54.690Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -601,7 +555,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:39.094Z",
+      "scrapedAt": "2026-12-28T14:12:56.684Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -624,7 +578,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:42.581Z",
+      "scrapedAt": "2026-12-28T14:12:59.937Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -647,7 +601,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:44.639Z",
+      "scrapedAt": "2026-12-28T14:13:02.122Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -670,7 +624,7 @@
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:46.416Z",
+      "scrapedAt": "2026-12-28T14:13:03.934Z",
       "source": "text-pattern",
       "confidence": "low"
     },
@@ -684,16 +638,16 @@
         "slug": "samsung-galaxy-s26-256gb"
       },
       "url": "https://www.3.dk/shop/mobiler/samsung/samsung-galaxy-s26/",
-      "minPrice": 4739,
+      "minPrice": 8639,
       "components": {
-        "upfront": 2999,
+        "upfront": 6899,
         "deviceMonthly": 0,
         "planMonthly": 290,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:52.717Z",
+      "scrapedAt": "2026-12-28T14:13:11.049Z",
       "source": "text-pattern",
       "confidence": "medium"
     },
@@ -707,18 +661,90 @@
         "slug": "iphone-17-256gb"
       },
       "url": "https://www.3.dk/shop/mobiler/apple/iphone-17/",
-      "minPrice": 8739,
+      "minPrice": 8339,
       "components": {
-        "upfront": 6999,
+        "upfront": 6599,
         "deviceMonthly": 0,
         "planMonthly": 290,
         "setupFee": 0
       },
       "computedMinPrice": null,
       "bindingMonths": 6,
-      "scrapedAt": "2026-12-27T11:48:59.293Z",
+      "scrapedAt": "2026-12-28T14:13:18.428Z",
       "source": "text-pattern",
       "confidence": "medium"
+    },
+    {
+      "id": "telmore:samsung-galaxy-s26-256gb",
+      "provider": "telmore",
+      "phone": {
+        "brand": "Samsung",
+        "model": "Galaxy S26",
+        "storage": 256,
+        "slug": "samsung-galaxy-s26-256gb"
+      },
+      "url": "https://www.telmore.dk/shop/mobiltelefoner/Samsung/galaxy-s26-white-256gb",
+      "minPrice": 5793,
+      "components": {
+        "upfront": 3999,
+        "deviceMonthly": 0,
+        "planMonthly": 299,
+        "setupFee": 0
+      },
+      "computedMinPrice": null,
+      "bindingMonths": 6,
+      "scrapedAt": "2026-12-27T11:45:59.632Z",
+      "source": "text-pattern",
+      "confidence": "medium",
+      "stale": true
+    },
+    {
+      "id": "telmore:iphone-17-pro-256gb",
+      "provider": "telmore",
+      "phone": {
+        "brand": "Apple",
+        "model": "iPhone 17 Pro",
+        "storage": 256,
+        "slug": "iphone-17-pro-256gb"
+      },
+      "url": "https://www.telmore.dk/shop/mobiltelefoner/apple/iphone-17-pro",
+      "minPrice": 10593,
+      "components": {
+        "upfront": 8799,
+        "deviceMonthly": 0,
+        "planMonthly": 299,
+        "setupFee": 0
+      },
+      "computedMinPrice": null,
+      "bindingMonths": 6,
+      "scrapedAt": "2026-12-27T11:46:54.174Z",
+      "source": "text-pattern",
+      "confidence": "medium",
+      "stale": true
+    },
+    {
+      "id": "telmore:google-pixel-11-256gb",
+      "provider": "telmore",
+      "phone": {
+        "brand": "Google",
+        "model": "Pixel 11",
+        "storage": 256,
+        "slug": "google-pixel-11-256gb"
+      },
+      "url": "https://www.telmore.dk/shop/mobiltelefoner/google/pixel-11-obsidian-256gb",
+      "minPrice": 8793,
+      "components": {
+        "upfront": 6999,
+        "deviceMonthly": 0,
+        "planMonthly": 299,
+        "setupFee": 0
+      },
+      "computedMinPrice": null,
+      "bindingMonths": 6,
+      "scrapedAt": "2026-12-27T11:47:07.523Z",
+      "source": "text-pattern",
+      "confidence": "medium",
+      "stale": true
     },
     {
       "id": "telmore:samsung-galaxy-s26-plus-256gb",
@@ -767,30 +793,6 @@
       "source": "text-pattern",
       "confidence": "low",
       "stale": true
-    },
-    {
-      "id": "telmore:iphone-17-256gb",
-      "provider": "telmore",
-      "phone": {
-        "brand": "Apple",
-        "model": "iPhone 17",
-        "storage": 256,
-        "slug": "iphone-17-256gb"
-      },
-      "url": "https://www.telmore.dk/shop/mobiltelefoner/apple/iphone-17",
-      "minPrice": 8793,
-      "components": {
-        "upfront": 6999,
-        "deviceMonthly": 0,
-        "planMonthly": 299,
-        "setupFee": 0
-      },
-      "computedMinPrice": null,
-      "bindingMonths": 6,
-      "scrapedAt": "2026-10-01T11:37:47.814Z",
-      "source": "text-pattern",
-      "confidence": "medium",
-      "stale": true
     }
   ],
   "warnings": [
@@ -798,9 +800,12 @@
     "cbb/google-pixel-11-256gb: udbyderen afviser vores bot (HTTP 403) — ikke tilgængelig",
     "cbb/google-pixel-11-pro-256gb: udbyderen afviser vores bot (HTTP 403) — ikke tilgængelig",
     "norlys/iphone-17-pro-256gb: kunne ikke hente siden (HTTP 404 for https://shop.norlys.dk/shop/apple/apple-iphone-17-pro/)",
-    "telmore: kasserede 7793 kr., som blev fundet identisk for samsung-galaxy-s26-plus-256gb, iphone-17-256gb — et beløb, der er ens på tværs af modeller, hører til siden og ikke til telefonen",
+    "telmore: kasserede 8793 kr., som blev fundet identisk for samsung-galaxy-s26-256gb, google-pixel-11-256gb — et beløb, der er ens på tværs af modeller, hører til siden og ikke til telefonen",
+    "telmore: kasserede 10593 kr., som blev fundet identisk for samsung-galaxy-s26-plus-256gb, iphone-17-pro-256gb — et beløb, der er ens på tværs af modeller, hører til siden og ikke til telefonen",
+    "telmore:samsung-galaxy-s26-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "telmore:iphone-17-pro-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
+    "telmore:google-pixel-11-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
     "telmore:samsung-galaxy-s26-plus-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
-    "norlys:iphone-17-pro-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)",
-    "telmore:iphone-17-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)"
+    "norlys:iphone-17-pro-256gb: intet nyt tilbud i dag — beholder gårsdagens data (markeret stale)"
   ]
 }
